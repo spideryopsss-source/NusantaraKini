@@ -1,0 +1,185 @@
+/* ==========================
+   GLOBAL
+========================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    transition: 0.3s;
+}
+
+/* MODE GELAP */
+.dark-mode {
+    background: #1b1b1b;
+    color: white;
+}
+
+.dark-mode .header,
+.dark-mode .news-card {
+    background: #2a2a2a;
+    color: white;
+}
+
+/* ❌ DIHAPUS agar NAVBAR tetap MERAH */
+/* .dark-mode .navbar { background: #444; } */
+
+/* AGAR TULISAN "Nusantara" JADI PUTIH SAAT MODE GELAP */
+.dark-mode .logo .red {
+    color: white !important;
+}
+
+.dark-mode .logo span {
+    color: white !important;
+}
+
+/* ==========================
+   TOMBOL BACA SELENGKAPNYA
+========================== */
+.btn-news {
+    display: inline-block;
+    background: red !important;
+    padding: 8px 10px;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.dark-mode .btn-news {
+    background: red !important;
+    color: white !important;
+}
+
+/* ==========================
+   MODE BUTTON
+========================== */
+.mode-btn {
+    padding: 8px 10px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background: #222;
+    color: white;
+    font-size: 18px;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.mode-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Agar tombol mode berada dekat pencarian */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* ==========================
+   HEADER
+========================== */
+.header {
+    background: #fff;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 3px solid black;
+    transition: 0.3s;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: red;
+}
+
+.logo span {
+    color: black;
+}
+
+.search-box input {
+    padding: 10px 12px;
+    width: 250px;
+    border-radius: 20px;
+    border: 1px solid #aaa;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+.navbar {
+    background: red;
+    padding: 12px 20px;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* ==========================
+   NEWS CARD
+========================== */
+.news-container {
+    padding: 20px;
+}
+
+#news-list {
+    padding: 20px;
+    display: grid;
+    gap: 20px;
+}
+
+.news-card {
+    display: flex;
+    gap: 15px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.15);
+}
+
+.news-card img {
+    width: 180px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ==========================
+   DETAIL PAGE
+========================== */
+.detail-container {
+    padding: 25px;
+}
+
+.detail-img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.detail-text {
+    font-size: 18px;
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+    background: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 40px;
+}
